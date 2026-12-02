@@ -1,0 +1,82 @@
+crash: {'kind': 'sigkill', 'at_s': 3.7, 'rows_committed_before_kill': 1897, 'last_planned_batch': 2, 'last_committed_batch': 2, 'batch_replayed_on_restart': None, 'replayed_batch_already_in_mysql': False}
+crash: {'kind': 'injected_after_commit', 'at_s': 15.2, 'last_planned_batch': 4, 'last_committed_batch': 3, 'batch_replayed_on_restart': 4, 'replayed_batch_already_in_mysql': True}
+crash: {'kind': 'sigkill', 'at_s': 25.3, 'rows_committed_before_kill': 23897, 'last_planned_batch': 6, 'last_committed_batch': 6, 'batch_replayed_on_restart': None, 'replayed_batch_already_in_mysql': False}
+crash: {'kind': 'sigkill', 'at_s': 36.6, 'rows_committed_before_kill': 33903, 'last_planned_batch': 9, 'last_committed_batch': 8, 'batch_replayed_on_restart': 9, 'replayed_batch_already_in_mysql': False}
+crash: {'kind': 'injected_after_commit', 'at_s': 47.6, 'last_planned_batch': 10, 'last_committed_batch': 9, 'batch_replayed_on_restart': 10, 'replayed_batch_already_in_mysql': True}
+crash: {'kind': 'sigkill', 'at_s': 60.9, 'rows_committed_before_kill': 58141, 'last_planned_batch': 12, 'last_committed_batch': 11, 'batch_replayed_on_restart': 12, 'replayed_batch_already_in_mysql': False}
+{
+  "test": "fault_tolerance",
+  "events_sent": 60000,
+  "loadgen": {
+    "events": 60000,
+    "seconds": 60.0,
+    "achieved_rate": 1000.0
+  },
+  "crashes": [
+    {
+      "kind": "sigkill",
+      "at_s": 3.7,
+      "rows_committed_before_kill": 1897,
+      "last_planned_batch": 2,
+      "last_committed_batch": 2,
+      "batch_replayed_on_restart": null,
+      "replayed_batch_already_in_mysql": false
+    },
+    {
+      "kind": "injected_after_commit",
+      "at_s": 15.2,
+      "last_planned_batch": 4,
+      "last_committed_batch": 3,
+      "batch_replayed_on_restart": 4,
+      "replayed_batch_already_in_mysql": true
+    },
+    {
+      "kind": "sigkill",
+      "at_s": 25.3,
+      "rows_committed_before_kill": 23897,
+      "last_planned_batch": 6,
+      "last_committed_batch": 6,
+      "batch_replayed_on_restart": null,
+      "replayed_batch_already_in_mysql": false
+    },
+    {
+      "kind": "sigkill",
+      "at_s": 36.6,
+      "rows_committed_before_kill": 33903,
+      "last_planned_batch": 9,
+      "last_committed_batch": 8,
+      "batch_replayed_on_restart": 9,
+      "replayed_batch_already_in_mysql": false
+    },
+    {
+      "kind": "injected_after_commit",
+      "at_s": 47.6,
+      "last_planned_batch": 10,
+      "last_committed_batch": 9,
+      "batch_replayed_on_restart": 10,
+      "replayed_batch_already_in_mysql": true
+    },
+    {
+      "kind": "sigkill",
+      "at_s": 60.9,
+      "rows_committed_before_kill": 58141,
+      "last_planned_batch": 12,
+      "last_committed_batch": 11,
+      "batch_replayed_on_restart": 12,
+      "replayed_batch_already_in_mysql": false
+    }
+  ],
+  "sigkills": 4,
+  "injected_crashes_after_commit": 2,
+  "unexpected_exits": 0,
+  "crashes_followed_by_replay": 4,
+  "replays_of_batches_already_in_mysql": 2,
+  "rows_in_mysql": 60000,
+  "distinct_event_ids": 60000,
+  "distinct_offsets": 60000,
+  "lost": 0,
+  "duplicates": 0,
+  "aggregate_count_sum": 60000,
+  "passed": true
+}
+saved /Users/amoghp/IdeaProjects/Comparative-Analysis-of-Streaming-and-Batch-Processing-Using-Apache-Spark-and-Kafka/DBT_PROJECT_MAIN_!/results/fault_test.json

@@ -1,0 +1,46 @@
+{
+  "test": "latency",
+  "runs": {
+    "rowwise": {
+      "strategy": "rowwise",
+      "loadgen": {
+        "events": 90000,
+        "seconds": 90.0,
+        "achieved_rate": 1000.0
+      },
+      "events_measured": 81247,
+      "batches": 46,
+      "warmup_batches_excluded": 5,
+      "mean_batch_size": 1956.5,
+      "p50_ms": 1445,
+      "p95_ms": 2364,
+      "p99_ms": 3574,
+      "mean_ms": 1465,
+      "max_ms": 4387
+    },
+    "batched": {
+      "strategy": "batched",
+      "loadgen": {
+        "events": 90000,
+        "seconds": 90.0,
+        "achieved_rate": 1000.0
+      },
+      "events_measured": 80108,
+      "batches": 46,
+      "warmup_batches_excluded": 5,
+      "mean_batch_size": 1956.5,
+      "p50_ms": 1181,
+      "p95_ms": 2080,
+      "p99_ms": 2428,
+      "mean_ms": 1183,
+      "max_ms": 3122
+    }
+  },
+  "improvement_pct": {
+    "p50_ms": 18.3,
+    "p95_ms": 12.0,
+    "p99_ms": 32.1,
+    "mean_ms": 19.2
+  }
+}
+saved /Users/amoghp/IdeaProjects/Comparative-Analysis-of-Streaming-and-Batch-Processing-Using-Apache-Spark-and-Kafka/DBT_PROJECT_MAIN_!/results/latency_test.json
