@@ -1,0 +1,16 @@
+FROM apache/spark:3.5.3-scala2.12-java17-python3-ubuntu
+
+USER root
+
+RUN pip install --no-cache-dir kafka-python==2.0.2 mysql-connector-python==9.1.0 psutil==6.1.0
+
+# Kafka source for Structured Streaming, baked in so no runtime --packages download is needed.
+RUN cd /opt/spark/jars && for j in \
+      org/apache/spark/spark-sql-kafka-0-10_2.12/3.5.3/spark-sql-kafka-0-10_2.12-3.5.3.jar \
+      org/apache/spark/spark-token-provider-kafka-0-10_2.12/3.5.3/spark-token-provider-kafka-0-10_2.12-3.5.3.jar \
+      org/apache/kafka/kafka-clients/3.4.1/kafka-clients-3.4.1.jar \
+      org/apache/commons/commons-pool2/2.11.1/commons-pool2-2.11.1.jar ; do \
+      wget -q "https://repo1.maven.org/maven2/$j" ; done
+
+ENV PYTHONPATH=/app PYTHONUNBUFFERED=1
+WORKDIR /work
